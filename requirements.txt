@@ -1,0 +1,7 @@
+--extra-index-url https://pypi.nvidia.com
+
+matplotlib>=2.1.0
+scipy>=1.0.0
+svgwrite>=1.1.12
+tensorflow[and-cuda]>=2.18.0
+tensorflow-probability>=0.25.0
